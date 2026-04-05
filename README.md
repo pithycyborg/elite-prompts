@@ -15,7 +15,7 @@ High-density AI prompts engineered for reliability across frontier models. Every
 ## Characteristics
 
 - **Format:** JSON-structured or Markdown-delimited.
-- **Model-Agnostic:** Verified on GPT-4o, Claude 3.5, and Llama 3.
+- **Model-Agnostic:** Verified on GPT, Claude, Grok, and Gemini.
 - **Deterministic:** Engineered for repeatable, low-variance results.
 - **Versioned:** Iteratively refined through newsletter testing.
 
